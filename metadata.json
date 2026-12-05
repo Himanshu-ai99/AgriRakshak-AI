@@ -1,0 +1,6 @@
+{
+  "name": "AgriRakshak AI",
+  "description": "Smart Technology, Safe Farming. AI-powered crop health insights, pesticide label safety reader, and bilingual farming guidance for small farmers in Bihar, India.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
